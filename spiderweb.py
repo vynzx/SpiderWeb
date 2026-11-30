@@ -31,10 +31,11 @@ def crawl(target):
      continue
   # Add the url as a visited url
   visited.add(url)
-  # Print the url
-  click.echo(colorama.Fore.GREEN + "[+] Crawling " + colorama.Fore.WHITE + url)
   # Get the HTML of the page
   page = requests.get(url)
+  statut = page.status_code
+  # Print the url
+  print(colorama.Fore.GREEN + "[+] Crawling " + colorama.Fore.WHITE + url, colorama.Fore.YELLOW + f"[STATUT CODE: {statut}]")
   soup = b(page.text, "html.parser")
   # Get all the links with a href in the HTML
   links = soup.find_all("a", href=True)

@@ -32,6 +32,7 @@ Install SpiderWeb:
 ```bash
 pip install .
 ```
+(Note: On linux, you must use pipx instead)
 
 ## Usage
 
