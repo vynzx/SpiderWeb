@@ -10,7 +10,7 @@ SpiderWeb is a lightweight web crawler written in Python. It uses Requests to re
 - Retrieves web pages using Requests.
 - Extracts HTML links using BeautifulSoup.
 - Resolves relative URLs using urljoin.
-- Colored terminal output using Colorama.
+- Display the HTTP Code of each link.
 - Lightweight and easy to use.
 
 ## Requirements
