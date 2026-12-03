@@ -11,7 +11,7 @@ from urllib.parse import urljoin
   help="HTTP Timeout in seconds (default: 10)"
 )
 def crawl(target, timeout):
- click.echo(colorama.Fore.GREEN + r"""
+ click.echo(colorama.Fore.GREEN + fr"""
   ________  ________  ___  ________  _______   ________  ___       __   _______   ________     
 |\   ____\|\   __  \|\  \|\   ___ \|\  ___ \ |\   __  \|\  \     |\  \|\  ___ \ |\   __  \                              
 \ \  \___|\ \  \|\  \ \  \ \  \_|\ \ \   __/|\ \  \|\  \ \  \    \ \  \ \   __/|\ \  \|\ /_   
@@ -21,7 +21,8 @@ def crawl(target, timeout):
    |\_________\|__|     \|__|\|_______|\|_______|\|__|\|__|\|____________|\|_______|\|_______|
    \|_________|                                                                               
  
- - Python Crawler
+ - Base link: {target}
+ - Timeout: {timeout}
 
  """)
  # List of links to crawl
