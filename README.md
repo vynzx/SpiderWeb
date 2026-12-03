@@ -1,4 +1,5 @@
 # SpiderWeb 🕷️
+![Diagram](/assets/diagram.png "Diagram")
 
 ![SpiderWeb](/assets/spiderweb.png "SpiderWeb")
 
