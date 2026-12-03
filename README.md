@@ -1,19 +1,16 @@
 # SpiderWeb 🕷️
-![Diagram](/assets/diagram.png "Diagram")
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/vynzx/spiderweb?utm_source=readme&utm_medium=badge)
 
 ![SpiderWeb](/assets/spiderweb.png "SpiderWeb")
 
-SpiderWeb is a lightweight web crawler written in Python. It uses Requests to retrieve web pages and BeautifulSoup to extract links.
+SpiderWeb is a lightweight web crawler written in Python.
 
 ## Features
 
-- Simple command-line interface powered by Click.
-- Retrieves web pages using Requests.
-- Extracts HTML links using BeautifulSoup.
 - Resolves relative URLs using urljoin.
 - Display the HTTP Code of each link.
 - Lightweight and easy to use.
-- You can add a custom timeout
+- You can add a custom timeout.
 
 ## Requirements
 
