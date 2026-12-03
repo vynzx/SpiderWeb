@@ -4,7 +4,13 @@ from urllib.parse import urljoin
 
 @click.command()
 @click.argument("target")
-def crawl(target):
+@click.option(
+  "--timeout",
+  default=10,
+  type=int,
+  help="HTTP Timeout in seconds (default: 10)"
+)
+def crawl(target, timeout):
  click.echo(colorama.Fore.GREEN + r"""
   ________  ________  ___  ________  _______   ________  ___       __   _______   ________     
 |\   ____\|\   __  \|\  \|\   ___ \|\  ___ \ |\   __  \|\  \     |\  \|\  ___ \ |\   __  \                              
@@ -32,7 +38,7 @@ def crawl(target):
   # Add the url as a visited url
   visited.add(url)
   # Get the HTML of the page
-  page = requests.get(url)
+  page = requests.get(url, timeout=timeout)
   statut = page.status_code
   # Print the url
   print(colorama.Fore.GREEN + "[+] Crawling " + colorama.Fore.WHITE + url, colorama.Fore.YELLOW + f"[STATUT CODE: {statut}]")

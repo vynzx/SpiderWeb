@@ -13,6 +13,7 @@ SpiderWeb is a lightweight web crawler written in Python. It uses Requests to re
 - Resolves relative URLs using urljoin.
 - Display the HTTP Code of each link.
 - Lightweight and easy to use.
+- You can add a custom timeout
 
 ## Requirements
 
@@ -43,9 +44,9 @@ Run SpiderWeb with a target URL:
 spiderweb https://example.com
 ```
 
-### Help
+### Help & Options
 
-Display the command-line help:
+Display the command-line help and check the options:
 
 ```bash
 spiderweb --help
